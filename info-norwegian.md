@@ -51,12 +51,12 @@ Vår utsjekkstid er kl. 12:00 på avreisedagen.
 
 ## Parkering
 Hotellet har parkering som kan reserveres i resepsjonen.  
-[Vis nærmeste parkeringshus i Google Maps](https://www.google.com/maps/search/?api=1&query=Trondheim+S+P-hus)
+[Vis nærmeste parkeringshus i Google Maps](https://www.google.com/maps/place/Trondheim+S+P-hus/@63.4356833,10.4043676,17z/data=!4m6!3m5!1s0x466d31de871b8231:0x197cd8fea9c99959!8m2!3d63.4356833!4d10.4043676!16s%2Fg%2F11kjf6rxlw)
 
 ### Fasiliteter i nærheten (Google Maps)  
 [Flybussen: holdeplass utenfor Chesterfield Hotel](https://www.google.com/maps/search/?api=1&query=Chesterfield+Hotel+Trondheim)  
 [Nærmeste dagligvarebutikk: Bunnpris Trondheim S](https://www.google.com/maps/search/?api=1&query=63.4362705,10.3994220)  
-[Nærmeste parkeringshus: Trondheim S P-hus](https://www.google.com/maps/search/?api=1&query=Trondheim+S+P-hus)
+[Nærmeste parkeringshus: Trondheim S P-hus](https://www.google.com/maps/place/Trondheim+S+P-hus/@63.4356833,10.4043676,17z/data=!4m6!3m5!1s0x466d31de871b8231:0x197cd8fea9c99959!8m2!3d63.4356833!4d10.4043676!16s%2Fg%2F11kjf6rxlw)
 
 ## Annen informasjon
 P-Hotels Brattøra er miljøsertifisert og vi ønsker større fokus på miljøvennlige valg.
