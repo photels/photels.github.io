@@ -4,42 +4,51 @@ title: "P-Hotels - Privacy policy"
 lang: "en"
 ---
 
-# Privacy Policy
+# Privacy policy
 
-We respect the privacy of visitors to the site, and therefore want to inform about how we use personal data. Below are guidelines for privacy for users of the website www.photels.no
+P-Hotels Brattøra AS is responsible for processing the personal data described here.
 
-We aim to treat personal information with respect and care. In order to improve the website and know how the website is used, information is collected using cookies.
+**P-Hotels Brattøra AS**, org. no. 997 963 326  
+Fosenkaia 7, 7010 Trondheim, Norway  
+Phone: [+47 73 60 40 05](tel:+4773604005)  
+Email: [brattora@p-hotels.no](mailto:brattora@p-hotels.no)
 
-### Cookies
+## When you visit the website
 
-We use the term "cookies" for cookies and other similar technologies that are covered by the EU directive on privacy in electronic communications.
+We do not use cookies or analytics on p-hotels.no. When you open the website, the company that hosts it for us receives your IP address and technical information about your browser. This is necessary to display the page. This data may be processed outside the EEA, including in the USA. The legal basis is our legitimate interest in running a working and secure website.
 
-Cookies are a standard internet technology that most websites use. A cookie is placed in your browser's internal memory, so that we can learn more about the way you use our content, and in the long run to be able to use this knowledge to offer you a better experience when you visit the website. These are log files that are stored on our servers or with third parties, such as IP addresses, browsers, operating systems, usage / navigation etc.
+You book rooms on a separate booking site. The information you enter there does not pass through p-hotels.no.
 
-Newer browsers like Chrome, Opera, Internet Explorer, Firefox, Safari are set to accept cookies automatically. You must therefore actively choose not to accept cookies in your browser settings. Note that this setting may cause many websites to not work optimally.
+Links to other services, such as booking, the online shop and maps, lead to websites with their own privacy and cookie policies.
 
-Our website uses cookies, and by using www.photels.no you agree that we can place cookies in your browser. We never store information that can identify you personally.
+## When you book and stay with us
 
-## Cookies used on our website:
+We process your name, contact details, details of your stay, payment information and any requests you make. We receive this from you or the booking site you used. We need it to fulfil our agreement with you and to meet legal requirements, such as accounting rules.
 
-### Google Analytics
+We also register guests and check ID when required by law. The police may have the right to inspect the guest register.
 
-Collects information about how visitors use the website. We use this information to create reports and further to improve the website. The cookies only collect information that is anonymous, hence the number of visitors to the website, where visitors come from and which pages they visit.
+## When you contact us
 
-P-Hotels wishes to follow the current privacy regulations at all times. If you have further questions about what information is stored or our privacy policy - please contact:
+We use the information you provide to reply and follow up. The legal basis is our legitimate interest in answering enquiries, or our agreement with you if it concerns a stay.
 
-## P-Hotels Brattøra
+## Camera surveillance
 
-FOSENKAIA 7  
-7010 TRONDHEIM  
-Telefon: +47 80 04 68 35  
-E-post: brattora@p-hotels.no
+The hotel has camera surveillance for security. The legal basis is our legitimate interest in protecting guests, staff and property.
 
-## P-Hotels Oslo
+## Who we share data with
 
-GRENSEN 19  
-0159 OSLO  
-Telefon: +47 23 31 80 00  
-E-post: oslo@p-hotels.no
+We share only what is necessary with our booking, payment, accounting and IT providers, and with authorities when required by law. We do not sell personal data.
+
+## How long we keep data
+
+We keep personal data only for as long as we need it for the purpose it was collected for, or as long as the law requires. How long depends on whether the stay has been completed and paid for, whether there are any open claims or enquiries, and which legal requirements apply, such as those for accounting and guest registration. We then delete or anonymise the data.
+
+Camera recordings are deleted when they are no longer needed for security or to follow up a specific incident.
+
+## Your rights
+
+You can ask to access, correct, delete, restrict or receive a copy of your data, and object to processing based on legitimate interest. Contact us at [brattora@p-hotels.no](mailto:brattora@p-hotels.no). You can also complain to the [Norwegian Data Protection Authority](https://www.datatilsynet.no/en/).
+
+Last updated: 17 December 2026
 
 [Go back](/en)

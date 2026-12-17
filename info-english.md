@@ -51,13 +51,13 @@ For departures later than this please contact the reception. We charge NOK 100 p
 
 ## Parking
 The hotel has limited parking space that can be reserved in the reception. 
-[Show closest parking garage in Google Maps](https://goo.gl/maps/7Zoa8xpc1VuATjaL8)
+[Show closest parking garage in Google Maps](https://www.google.com/maps/place/Trondheim+S+P-hus/@63.4356833,10.4043676,17z/data=!4m6!3m5!1s0x466d31de871b8231:0x197cd8fea9c99959!8m2!3d63.4356833!4d10.4043676!16s%2Fg%2F11kjf6rxlw)
 
 
 ### Nearby facilities (Google Maps)  
-[Closest airport bus stop](https://goo.gl/maps/7Zoa8xpc1VuATjaL8)  
-[Closest supermarket](https://goo.gl/maps/7Zoa8xpc1VuATjaL8)  
-[Closest parking garage](https://goo.gl/maps/7Zoa8xpc1VuATjaL8)
+[Airport bus: stop outside Chesterfield Hotel](https://www.google.com/maps/search/?api=1&query=Chesterfield+Hotel+Trondheim)  
+[Closest supermarket: Bunnpris Trondheim S](https://www.google.com/maps/search/?api=1&query=63.4362705,10.3994220)  
+[Closest parking garage: Trondheim S P-hus](https://www.google.com/maps/place/Trondheim+S+P-hus/@63.4356833,10.4043676,17z/data=!4m6!3m5!1s0x466d31de871b8231:0x197cd8fea9c99959!8m2!3d63.4356833!4d10.4043676!16s%2Fg%2F11kjf6rxlw)
 
        
 ## Other information
