@@ -6,7 +6,7 @@ lang: "no-nb"
 
 # Retningslinjer for personvern
 
-Vi respekterer personvernet til nettstedets besøkende, og ønsker derfor å informere om hvordan vi bruker persondata. Under følger retningslinjer for personvern for brukere av nettstedet www.photels.no
+Vi respekterer personvernet til nettstedets besøkende, og ønsker derfor å informere om hvordan vi bruker persondata. Under følger retningslinjer for personvern for brukere av nettstedet p-hotels.no
 
 Vi har som mål å behandle personopplysninger med respekt og forsiktighet. For å kunne forbedre nettsiden og vite hvordan nettsiden brukes, hentes det inn informasjon ved hjelp av informasjonskapsler.
 
@@ -18,7 +18,7 @@ Informasjonskapsler eller cookies, er en standard internett-teknologi som de all
 
 Nyere nettlesere som Chrome, Opera, Internet Explorer, Firefox, Safari er innstilt på å akseptere informasjonskapsler automatisk. Du må derfor aktivt velge å ikke akseptere informasjonskapsler i innstillingene til din nettleser. Merk at denne innstillingen kan føre til at mange nettsteder ikke vil fungere optimalt.
 
-Vår nettside benytter informasjonskapsler, og ved å bruke www.photels.no samtykker du i at vi kan sette informasjonskapsler i din nettleser. Vi lagrer aldri informasjon som kan identifisere deg personlig.
+Vår nettside benytter informasjonskapsler, og ved å bruke p-hotels.no samtykker du i at vi kan sette informasjonskapsler i din nettleser. Vi lagrer aldri informasjon som kan identifisere deg personlig.
 
 ## Informasjonskapsler som brukes på våre nettsider:
 
@@ -32,14 +32,7 @@ P-Hotels ønsker til enhver tid å følge gjeldende regelverk for personvern. Om
 
 FOSENKAIA 7  
 7010 TRONDHEIM  
-Telefon: +47 80 04 68 35  
+Telefon: +47 73 60 40 05  
 E-post: brattora@p-hotels.no
-
-## P-Hotels Oslo
-
-GRENSEN 19  
-0159 OSLO  
-Telefon: +47 23 31 80 00  
-E-post: oslo@p-hotels.no
 
 [Gå tilbake](/)
