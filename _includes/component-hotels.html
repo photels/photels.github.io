@@ -11,8 +11,8 @@
       <div>
         <ul>
           <li class="address">{{ hotel.address }}, {{ hotel.zip }} {{ hotel.city }}</li>
-          <li class="phone">{{ hotel.phone }}</li>
-          <li class="email">{{ hotel.email }}</li>
+          <li class="phone"><a href="tel:{{ hotel.phone | remove: ' ' }}">{{ hotel.phone }}</a></li>
+          <li class="email"><a href="mailto:{{ hotel.email }}">{{ hotel.email }}</a></li>
           <li class="rooms">{{ hotel.[page.lang].rooms }}</li>
           <li class="conference">{{ hotel.[page.lang].conference }}</li>
         </ul>
